@@ -1,11 +1,11 @@
-<img src="assets/banner.png" alt="Terminal showing victor --status: building AI automations, LLM/RAG apps and Python; researching recommender systems (PhD); taught web development and software projects at UMSA; coffee 2 of 3, tests passing: mostly" width="100%">
+<img src="assets/banner.png" alt="Terminal showing victor --status: building AI automations, LLM/RAG apps and Python; researching recommender systems (PhD); taught web development and software projects at university level; coffee 2 of 3, tests passing: mostly" width="100%">
 
 # Hi, I'm Victor
 
 I build AI automations and LLM/RAG apps in Python. Basically, I automate repetitive tasks so I have more time to automate repetitive tasks.
 
-- **Researching:** recommender systems, as a PhD student in Applied Informatics at UMSA, Bolivia
-- **Taught:** web development and software projects at UMSA
+- **Researching:** recommender systems, as a PhD student in Applied Informatics
+- **Taught:** web development and software projects at university level
 - **Built:** [SeaLyon](https://sealyon.net), an experiment that gathered tech events from many platforms in one place (now archived)
 
 ## Selected work
