@@ -6,7 +6,7 @@ I build AI automations and LLM/RAG apps in Python. Basically, I automate repetit
 
 - **Researching:** recommender systems, as a PhD student in Applied Informatics
 - **Taught:** web development and software projects at university level
-- **Built:** [SeaLyon](https://sealyon.net), an experiment that gathered tech events from many platforms in one place (now archived)
+- **Building:** [SeaLyon](https://sealyon.net), an AI recommender for platforms, in development
 
 ## Selected work
 
